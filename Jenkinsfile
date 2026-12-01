@@ -25,6 +25,14 @@ pipeline {
             }
         }
 
+        stage('Test unitaire') {
+            steps {
+                dir('backend') {
+                    sh 'mvn test -Dtest=EntrepriseServiceImplTest'
+                }
+            }
+        }
+
         stage('Docker Build') {
             steps {
                 dir('backend') {
