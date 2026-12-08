@@ -38,9 +38,4 @@ public class EntrepriseServiceImpl implements IEntrepriseService {
     public List<Entreprise> getAllEntreprises() {
         return entrepriseRepository.findAll();
     }
-
-    public int tailleDuNom() {
-        String nom = null;
-        return nom.length();
-    }
 }
